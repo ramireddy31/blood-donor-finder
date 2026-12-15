@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# Blood Donor Finder
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React app for browsing blood donors. Filter by blood group, search by city, sort the list, and send a help request to donors who are available.
 
-## Available Scripts
+This is a front-end prototype. The donor list is sample data defined in `src/App.js`, and "Request Help" shows a confirmation message instead of contacting anyone. There is no backend or database yet.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Filter donors by blood group (A+, A-, B+, B-, AB+, AB-, O+, O-)
+- Search by city, case-insensitive
+- Sort by name, city, or availability
+- Summary cards for total and available donors
+- "Request Help" button, disabled for donors who are not available
+- Empty state when no donor matches the filters
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+React 19, Create React App, plain CSS, React Testing Library and Jest.
 
-### `npm test`
+## Running locally
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Requirements: Node.js 18+.
 
-### `npm run build`
+```bash
+npm install
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Open http://localhost:3000.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Tests
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm test
+```
 
-### `npm run eject`
+The tests cover the initial list and stats, blood group filtering, case-insensitive city search, the empty state, name sorting, disabled buttons for unavailable donors, and the help request confirmation.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Ideas for next steps
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Donor registration form and a backend API with a database
+- Real request flow (email or SMS) instead of the confirmation message
+- Location-based search
